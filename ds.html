@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+  min-height: 100vh;
+  animation: fadeIn 0.8s ease;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #38bdf8;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin: 8px 0;
+  width: 100%;
+}
+
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(15px);}
+  to {opacity:1; transform: translateY(0);}
+}
+</style>
+  <meta charset="UTF-8">
+  <title>Data Science</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📊 Data Science</h1>
+
+  <ul>
+    <li>Statistics</li>
+    <li>Python</li>
+    <li>Data Analysis</li>
+  </ul>
+
+  <a href="index.html">⬅ Back</a>
+
+</body>
+</html>
+
+<h2>🔹 Types of Data</h2>
+<ul>
+  <li>Structured Data (tables, databases)</li>
+  <li>Unstructured Data (images, videos)</li>
+  <li>Semi-structured Data (JSON, XML)</li>
+</ul>
+
+<h2>🔹 Data Science Process</h2>
+<ul>
+  <li>Collect data</li>
+  <li>Clean data</li>
+  <li>Analyze data</li>
+  <li>Visualize results</li>
+</ul>
+
+<h2>🔹 Popular Libraries</h2>
+<ul>
+  <li>NumPy</li>
+  <li>Pandas</li>
+  <li>Matplotlib</li>
+</ul>
+
+<div class="container">
+
+  <h2>🏠 Dashboard</h2>
+  <p>Welcome back! Here is your control panel 👋</p>
+
+  <div class="card">
+    <h3>📊 Overview</h3>
+    <p>Your activity and updates will appear here.</p>
+  </div>
+
+  <div class="card">
+    <h3>🔐 Account Status</h3>
+    <p>Everything is secure and working fine.</p>
+  </div>
+
+  <div class="card">
+    <h3>⚡ Quick Actions</h3>
+    <button onclick="location.href='ai.html'">Go to AI Page</button>
+    <button onclick="alert('Settings coming soon!')">Settings</button>
+  </div>
+
+
+</div>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Data Science Dashboard</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #111827;
+      color: white;
+      padding: 20px;
+    }
+
+    .box {
+      background: #374151;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!DOCTYPE html>
+<html>
+<head>
+    <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  h1, h2, h3 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  /* GLASS CARD */
+  .card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 18px;
+    margin: 15px 0;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.09);
+  }
+
+  /* BUTTONS */
+  button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.4);
+  }
+
+  /* INPUTS */
+  input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin: 5px 0;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* CENTER TEXT OPTION */
+  .center {
+    text-align: center;
+  }
+
+  /* NAVBAR (optional if you want later) */
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    opacity: 0.8;
+  }
+
+  .nav a:hover {
+    opacity: 1;
+  }
+</style>
+    <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  h1, h2, h3 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  /* GLASS CARD */
+  .card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 18px;
+    margin: 15px 0;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.09);
+  }
+
+  /* BUTTONS */
+  button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.4);
+  }
+
+  /* INPUTS */
+  input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin: 5px 0;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* CENTER TEXT OPTION */
+  .center {
+    text-align: center;
+  }
+
+  /* NAVBAR (optional if you want later) */
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    opacity: 0.8;
+  }
+
+  .nav a:hover {
+    opacity: 1;
+  }
+</style>
+  <title>Data Science Hub</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #0b1220;
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+    }
+
+    .title {
+      color: #38bdf8;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    ul {
+      margin: 5px 0 0 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>📊 Data Science Hub</h1>
+
+  <!-- PYTHON BASICS -->
+  <div class="card">
+    <div class="title">🐍 Python Basics</div>
+    <ul>
+      <li>Variables & Data Types (int, float, string, list)</li>
+      <li>Conditions (if, else, elif)</li>
+      <li>Loops (for, while)</li>
+      <li>Functions (def, return)</li>
+      <li>File Handling</li>
+      <li>OOP (Classes & Objects)</li>
+      <li>Libraries: NumPy, Pandas, Matplotlib</li>
+    </ul>
+  </div>
+
+  <!-- DATA SCIENCE FLOW -->
+  <div class="card">
+    <div class="title">📈 Data Science Workflow</div>
+    <ul>
+      <li>Data Collection</li>
+      <li>Data Cleaning</li>
+      <li>Data Visualization</li>
+      <li>Feature Engineering</li>
+      <li>Model Training</li>
+      <li>Model Evaluation</li>
+    </ul>
+  </div>
+
+  <!-- MACHINE LEARNING MODELS -->
+  <div class="card">
+    <div class="title">🤖 Machine Learning Models</div>
+    <ul>
+      <li>Linear Regression (prediction of values)</li>
+      <li>Logistic Regression (classification)</li>
+      <li>Decision Tree</li>
+      <li>Random Forest</li>
+      <li>K-Nearest Neighbors (KNN)</li>
+      <li>Support Vector Machine (SVM)</li>
+    </ul>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="card">
+    <div class="title">🛠️ Beginner Projects</div>
+    <ul>
+      <li>Student Marks Predictor</li>
+      <li>House Price Prediction</li>
+      <li>Spam Email Detector</li>
+      <li>Movie Recommendation System</li>
+      <li>Weather App using API</li>
+      <li>Chatbot using Python</li>
+    </ul>
+  </div>
+
+  <!-- ADVANCED PROJECTS -->
+  <div class="card">
+    <div class="title">🚀 Advanced Projects</div>
+    <ul>
+      <li>Face Recognition System</li>
+      <li>Handwritten Digit Recognition (MNIST)</li>
+      <li>Stock Price Prediction</li>
+      <li>AI Chatbot (NLP based)</li>
+      <li>Fake News Detection System</li>
+    </ul>
+  </div>
+
+</body>
+</html>
+
+<button onclick="logout()">Logout</button>
+
+<script>
+function logout() {
+  let confirmLogout = confirm("Are you sure you want to logout?");
+  if (confirmLogout) {
+    window.location.href = "index.html";
+  }
+}
+</script>

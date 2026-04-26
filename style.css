@@ -1,0 +1,102 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY + BACKGROUND */
+body {
+  font-family: Arial, sans-serif;
+  color: rgb(57, 55, 55);
+  text-align: center;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND IMAGE (light visible) */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: url('study.jpg') center/cover no-repeat;
+
+  opacity: 0.12; /* increase visibility */
+  z-index: -1;
+}
+
+body {
+  background: linear-gradient(to right, #0f172a, #1e293b);
+}
+
+/* HEADER */
+h1 {
+  background-color: #020617;
+  padding: 20px;
+}
+
+/* TEXT */
+p {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* BUTTON LINKS */
+.buttons {
+  margin-top: 30px;
+}
+
+a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  background-color: #38bdf8;
+  color: black;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+a:hover {
+  background-color: #0ea5e9;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: rgba(30, 41, 59, 0.8);
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+}
+
+/* INPUT */
+input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+  border: none;
+  margin: 5px;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 20px;
+  background-color: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0ea5e9;
+}

@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+  min-height: 100vh;
+  animation: fadeIn 0.8s ease;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #38bdf8;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin: 8px 0;
+  width: 100%;
+}
+
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(15px);}
+  to {opacity:1; transform: translateY(0);}
+}
+</style>
+
+    <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  h1, h2, h3 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  /* GLASS CARD */
+  .card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 18px;
+    margin: 15px 0;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.09);
+  }
+
+  /* BUTTONS */
+  button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.4);
+  }
+
+  /* INPUTS */
+  input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin: 5px 0;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* CENTER TEXT OPTION */
+  .center {
+    text-align: center;
+  }
+
+  /* NAVBAR (optional if you want later) */
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .nav a {
+    color: rgb(125, 116, 116);
+    text-decoration: none;
+    margin: 0 10px;
+    opacity: 0.8;
+  }
+
+  .nav a:hover {
+    opacity: 1;
+  }
+</style>
+  <title>Hilal's AI & DS Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Hilal's AI & DS Notes 🚀</h1>
+  <p>Welcome to my study website!</p>
+
+  <div class="buttons">
+    <a href="ai.html">📘 AI Notes</a>
+    <a href="ds.html">📊 Data Science Notes</a>
+  </div>
+
+</body>
